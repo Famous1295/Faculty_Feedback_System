@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Faculty Feedback Survey</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Faculty Feedback Survey</h2>
+    <form action="submit_feedback.php" method="POST">
+
+      <label>Student Name:</label>
+      <input type="text" name="student_name" required>
+
+      <label>Faculty Name:</label>
+      <select name="faculty_name" required>
+        <option value="">-- Select Faculty --</option>
+        <option>Prof. A Sharma</option>
+        <option>Dr. B Patel</option>
+        <option>Prof. C Singh</option>
+      </select>
+
+      <h3>Rate the following (1 - Poor, 5 - Excellent)</h3>
+
+      <label>1️⃣ Clarity of Explanation:</label>
+      <input type="number" name="q1" min="1" max="5" required>
+
+      <label>2️⃣ Subject Knowledge:</label>
+      <input type="number" name="q2" min="1" max="5" required>
+
+      <label>3️⃣ Interaction with Students:</label>
+      <input type="number" name="q3" min="1" max="5" required>
+
+      <label>4️⃣ Use of Examples & Illustrations:</label>
+      <input type="number" name="q4" min="1" max="5" required>
+
+      <label>5️⃣ Punctuality & Discipline:</label>
+      <input type="number" name="q5" min="1" max="5" required>
+
+      <label>Additional Comments:</label>
+      <textarea name="comments" rows="3"></textarea>
+
+      <button type="submit">Submit Feedback</button>
+    </form>
+  </div>
+</body>
+</html>
